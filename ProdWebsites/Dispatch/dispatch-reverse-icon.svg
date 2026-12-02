@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    <linearGradient id="rUpperWing" x1="250" y1="500" x2="770" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="rLowerWing" x1="480" y1="530" x2="785" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </linearGradient>
+    <linearGradient id="rTrailGrad" x1="250" y1="760" x2="430" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1024" height="1024" rx="228" fill="#F8FAFC"/>
+  <rect x="2" y="2" width="1020" height="1020" rx="226" stroke="#E2E8F0" stroke-width="4"/>
+
+  <g transform="translate(12, -12)">
+    <path d="M244 468 C228 474 228 496 244 503 L446 588 L748 258 C757 248 745 234 733 240 L244 468 Z" fill="url(#rUpperWing)"/>
+    <path d="M474 616 L558 806 C565 822 588 822 595 806 L788 286 C793 273 778 262 768 272 L474 616 Z" fill="url(#rLowerWing)"/>
+    <line x1="348" y1="610" x2="264" y2="694" stroke="url(#rTrailGrad)" stroke-width="26" stroke-linecap="round"/>
+    <line x1="398" y1="654" x2="282" y2="770" stroke="url(#rTrailGrad)" stroke-width="26" stroke-linecap="round"/>
+    <line x1="442" y1="704" x2="358" y2="788" stroke="url(#rTrailGrad)" stroke-width="26" stroke-linecap="round"/>
+  </g>
+</svg>
